@@ -1,32 +1,36 @@
 # Hi 👋, I'm Piyush Bhati
 
-![Typing](https://readme-typing-svg.herokuapp.com?size=25&color=00FF00&center=true&vCenter=true&width=600&lines=Machine+Learning+Enthusiast;Data+Science+Student;Python+Developer;Building+Real+World+Projects)
+![Typing](https://readme-typing-svg.herokuapp.com?size=25&color=00FF00&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;Data+Science+Student;Python+Developer;Building+Real+World+Projects)
+
+---
+
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Projects-green)
+![Profile](https://img.shields.io/badge/Profile-Active-success)
 
 ---
 
 ## 🚀 About Me
-- 🎓 Data Science Student passionate about real-world problem solving  
-- 🤖 Focused on Machine Learning, EDA & Predictive Modeling  
-- 📊 Strong in data analysis, visualization & feature engineering  
-- 🚀 Currently building projects in ML & analytics  
+- 🎓 Data Science Student  
+- 🤖 Passionate about Machine Learning & Data Analysis  
+- 📊 Strong in EDA, Visualization & Feature Engineering  
+- 🚀 Building real-world ML projects  
 
 ---
 
 ## 🛠 Tech Stack
-![Python](https://img.shields.io/badge/Python-3.10-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-yellow)
-![NumPy](https://img.shields.io/badge/NumPy-Numerical-blue)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)
-![Seaborn](https://img.shields.io/badge/Seaborn-Graphs-lightblue)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-green)
-![XGBoost](https://img.shields.io/badge/XGBoost-Model-success)
+- Python 🐍  
+- Pandas, NumPy  
+- Matplotlib, Seaborn  
+- Scikit-learn  
+- XGBoost  
 
 ---
 
 ## 📌 Featured Projects
 
 ### 🍔 Food Delivery Time Prediction
-Machine Learning regression project using feature engineering (Haversine distance, order_hour) and multiple models.  
+Machine Learning regression project using feature engineering (Haversine distance, order_hour).  
 🏆 Best Model: XGBoost (R² = 0.8195)
 
 🔗 https://github.com/piyushbhati210/food-delivery-time-prediction-ml
@@ -34,14 +38,14 @@ Machine Learning regression project using feature engineering (Haversine distanc
 ---
 
 ### 🏏 IPL Data Analysis
-EDA on IPL ball-by-ball dataset (~2.6 lakh records) analyzing player performance, scoring trends, and match insights.
+EDA on IPL dataset (~2.6 lakh records) with insights on players, scoring patterns, and match trends.
 
 🔗 https://github.com/piyushbhati210/IPL-EDA-Cricket-Analytics
 
 ---
 
 ### 🔍 Scam Analysis Project
-Cyber fraud analysis using FBI IC3 & FTC data focusing on victim profiling, scam tactics, and payment methods.
+Cyber fraud analysis using FBI & FTC data focusing on victim behavior and scam patterns.
 
 🔗 https://github.com/piyushbhati210/scam-analysis-project
 
@@ -58,7 +62,7 @@ Cyber fraud analysis using FBI IC3 & FTC data focusing on victim profiling, scam
 ---
 
 ## 🎯 Goals
-- 📌 Improve ML model performance & deployment skills  
+- 📌 Improve ML & model deployment skills  
 - 🚀 Build real-world AI applications  
 - 💼 Get internship in Data Science / ML  
 
@@ -70,4 +74,4 @@ Cyber fraud analysis using FBI IC3 & FTC data focusing on victim profiling, scam
 
 ---
 
-⭐ If you like my work, consider giving a star!
+⭐ If you like my work, give a star!
