@@ -57,7 +57,7 @@ Cyber fraud analysis using FBI & FTC data focusing on victim behavior and scam p
 ---
 
 ## 📊 Top Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=piyushbhati210&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=piyushbhati210&layout=compact&hide=jupyter%20notebook,html,css)
 
 ---
 
