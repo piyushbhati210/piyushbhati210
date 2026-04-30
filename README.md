@@ -1,3 +1,4 @@
+![Typing](https://readme-typing-svg.herokuapp.com?size=25&color=00FF00&center=true&vCenter=true&width=500&lines=Machine+Learning+Engineer;Data+Science+Student;Python+Developer)
 # Hi 👋, I'm Piyush Bhati
 
 🎓 Data Science Student | 🤖 Machine Learning Enthusiast | 📊 Data Analyst  
