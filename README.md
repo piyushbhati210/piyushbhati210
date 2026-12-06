@@ -1,77 +1,130 @@
 # Hi 👋, I'm Piyush Bhati
 
-![Typing](https://readme-typing-svg.herokuapp.com?size=25&color=00FF00&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;Data+Science+Student;Python+Developer;Building+Real+World+Projects)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=850&lines=AI%2FML+Engineer+Intern;Generative+AI+%26+RAG+Enthusiast;Data+Analyst+%2F+Data+Engineering+Intern;Python+%7C+SQL+%7C+Machine+Learning" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Developer-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine-Learning-green" />
+  <img src="https://img.shields.io/badge/Generative-AI-purple" />
+  <img src="https://img.shields.io/badge/Data-Analytics-orange" />
+</p>
 
 ---
 
-![Python](https://img.shields.io/badge/Python-3.10-blue)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Projects-green)
-![Profile](https://img.shields.io/badge/Profile-Active-success)
+## 🎯 Career Interests
+
+Currently seeking Internship / Entry-Level Opportunities in:
+
+- AI/ML Engineer Intern
+- Generative AI / RAG Engineer Intern
+- Data Analyst / Data Engineering Intern
+
+## 👨‍💻 About Me
+
+- 🎓 M.Sc. Data Science & Spatial Analytics student (AI Specialization).
+- 💻 Hands-on experience with Python, SQL, Machine Learning and NLP.
+- 🤖 Interested in Generative AI, LLMs, RAG and Agentic AI.
+- 📊 Experienced in data processing, exploratory data analysis and visualization.
+- 🚀 Enjoy building practical projects and learning new technologies.
+
+## 🛠️ Technical Skills
+
+**Programming:** Python, SQL, R (Basic)
+
+**Data Science & Analytics:** Pandas, NumPy, Data Cleaning, EDA, Data Preprocessing, Feature Engineering, Data Visualization
+
+**Machine Learning & Deep Learning:** Scikit-learn, PyTorch, Neural Networks, Model Development, Model Evaluation
+
+**Generative AI & NLP:** LLMs, RAG, Agentic AI, LangChain, SBERT, FAISS
+
+**Databases:** PostgreSQL, SQLite
+
+**Tools & Visualization:** Streamlit, Power BI, Matplotlib, Seaborn, Plotly, Excel, Jupyter Notebook, Google Colab, Git, GitHub
 
 ---
 
-## 🚀 About Me
-- 🎓 Data Science Student  
-- 🤖 Passionate about Machine Learning & Data Analysis  
-- 📊 Strong in EDA, Visualization & Feature Engineering  
-- 🚀 Building real-world ML projects  
+## 🚀 Featured Projects
 
----
+### 🛡️ SurveyGuard – Survey Data Quality & Field Monitoring
 
-## 🛠 Tech Stack
-- Python 🐍  
-- Pandas, NumPy  
-- Matplotlib, Seaborn  
-- Scikit-learn  
-- XGBoost  
+A data quality monitoring system built to validate survey records and identify data inconsistencies and interviewer risk patterns.
 
----
+- Processed 5,937 synthetic survey records.
+- Implemented 16 validation rules across six data-quality dimensions.
+- Built interactive dashboards for survey monitoring and reporting.
 
-## 📌 Featured Projects
+**Technologies:** Python, Pandas, SQL, React, Streamlit
+
+🔗 [View Repository](https://github.com/piyushbhati210/SurveyGuard)
+
+### 🤖 Kedara – Ask-a-Care-Resource
+
+An AI-powered question-answering assistant using retrieval-based techniques to provide relevant information from source documents.
+
+**Technologies:** Python, RAG, LLMs, NLP
+
+🔗 [View Repository](https://github.com/piyushbhati210/kedara)
 
 ### 🍔 Food Delivery Time Prediction
-Machine Learning regression project using feature engineering (Haversine distance, order_hour).  
-🏆 Best Model: XGBoost (R² = 0.8195)
 
-🔗 https://github.com/piyushbhati210/food-delivery-time-prediction-ml
+A Machine Learning project to predict food delivery time using data preprocessing and feature engineering.
 
----
+- Worked with approximately 45,000 records.
+- Created useful distance and time-based features.
+- Achieved an R² score of 0.8195.
 
-### 🏏 IPL Data Analysis
-EDA on IPL dataset (~2.6 lakh records) with insights on players, scoring patterns, and match trends.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn
 
-🔗 https://github.com/piyushbhati210/IPL-EDA-Cricket-Analytics
-
----
+🔗 [View Repository](https://github.com/piyushbhati210/food-delivery-time-prediction-ml)
 
 ### 🔍 Scam Analysis Project
-Cyber fraud analysis using FBI & FTC data focusing on victim behavior and scam patterns.
 
-🔗 https://github.com/piyushbhati210/scam-analysis-project
+Analysed FBI IC3 and FTC complaint data to understand cyber fraud patterns, victim behaviour and payment trends.
+
+**Technologies:** Python, Pandas, Data Analysis, Visualization
+
+🔗 [View Repository](https://github.com/piyushbhati210/scam-analysis-project)
+
+### 🏏 IPL Data Analysis
+
+Exploratory Data Analysis of approximately 2.6 lakh IPL ball-by-ball records to identify player performance, scoring patterns and match trends.
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
+
+🔗 [View Repository](https://github.com/piyushbhati210/IPL-EDA-Cricket-Analytics)
+
+### 🖼️ Computer Vision Projects
+
+Exploring image processing, computer vision and deep learning through practical projects.
+
+🔗 [View Repository](https://github.com/piyushbhati210/Computer-Vision)
 
 ---
 
-## 📈 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=piyushbhati210&show_icons=true&theme=radical)
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=piyushbhati210&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyushbhati210&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+</p>
 
 ---
 
-## 📊 Top Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=piyushbhati210&layout=compact&hide=jupyter%20notebook)
+## 📚 Currently Learning
 
----
-
-## 🎯 Goals
-- 📌 Improve ML & model deployment skills  
-- 🚀 Build real-world AI applications  
-- 💼 Get internship in Data Science / ML  
-
----
+- Advanced Generative AI and RAG
+- Machine Learning and Deep Learning
+- Data Engineering and Data Pipelines
+- Building and deploying practical AI solutions
 
 ## 📫 Connect With Me
-- LinkedIn: (add your link)
-- Email: (add your email)
+
+- 📧 Email: piyushbhati9413@gmail.com
+- 💼 LinkedIn: [Add your LinkedIn profile URL](YOUR_LINKEDIN_URL)
+- 📍 Location: Pune, Maharashtra, India
 
 ---
 
-⭐ If you like my work, give a star!
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
