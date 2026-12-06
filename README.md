@@ -1,47 +1,56 @@
-# Hi 👋, I'm Piyush Bhati
+# 👋 Hi, I'm Piyush Bhati
 
 ### M.Sc. Data Science | AI/ML | Generative AI | Data Analytics
 
-🎓 M.Sc. Data Science & Spatial Analytics (AI Specialization)
+<p align="center">
+  <a href="https://piyush-bhati-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/piyush-bhati-85650b285/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/piyushbhati210">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-💻 Python | SQL | Machine Learning | Deep Learning | NLP
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=AI%2FML+%26+Data+Science+Enthusiast;Generative+AI+%26+RAG+Developer;Python+%7C+SQL+%7C+Machine+Learning;Building+Practical+Data-Driven+Solutions" alt="Typing introduction"/>
+</p>
 
-🤖 Interested in building practical AI solutions, RAG systems and data-driven applications.
-
-📍 Pune, Maharashtra, India
+🎓 M.Sc. Data Science & Spatial Analytics (AI Specialization)  
+📍 Pune, Maharashtra, India  
+📧 piyushbhati9413@gmail.com
 
 ---
 
 ## 🎯 Career Interests
 
-**Currently seeking Internship / Entry-Level Opportunities in:**
+Currently seeking internship and entry-level opportunities in:
 
-- AI/ML Engineer
-- Generative AI / RAG Engineer
-- Data Analyst
-- Data Engineer
+- AI/ML Engineering
+- Generative AI and RAG Engineering
+- Data Analytics
+- Data Engineering
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Data Science student with hands-on experience in Python, Machine Learning, NLP, Generative AI and data analytics. I enjoy working on practical projects involving data processing, model development, AI-based solutions and interactive dashboards. I am continuously learning new technologies and looking for opportunities to contribute to real-world projects.
+I am an M.Sc. Data Science student with hands-on experience in Python, Machine Learning, NLP, Generative AI and data analytics. I enjoy developing practical projects involving data processing, machine learning, intelligent systems and interactive dashboards. I am continuously improving my technical skills and looking for opportunities to contribute to real-world projects.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, SQL, R (Basic)
-
-**Data Science & Analytics:** Pandas, NumPy, Data Cleaning, Data Preprocessing, EDA, Feature Engineering, Data Visualization
-
-**Machine Learning & Deep Learning:** Scikit-learn, PyTorch, Neural Networks, Model Development, Model Training, Model Evaluation
-
-**Generative AI & NLP:** LLMs, RAG, Agentic AI, LangChain, Sentence Transformers (SBERT), FAISS
-
-**Databases:** PostgreSQL, SQLite
-
-**Tools & Visualization:** Streamlit, Power BI, Matplotlib, Seaborn, Plotly, Excel, Jupyter Notebook, Google Colab, Git, GitHub
+| Category | Skills |
+|---|---|
+| Programming | Python, SQL, R (Basic) |
+| Data Science & Analytics | Pandas, NumPy, Data Cleaning, Data Preprocessing, EDA, Feature Engineering, Data Visualization |
+| Machine Learning & Deep Learning | Scikit-learn, PyTorch, Neural Networks, Model Development, Model Training, Model Evaluation |
+| Generative AI & NLP | LLMs, RAG, Agentic AI, LangChain, Sentence Transformers (SBERT), FAISS |
+| Databases | PostgreSQL, SQLite |
+| Tools & Visualization | Streamlit, Power BI, Matplotlib, Seaborn, Plotly, Excel, Jupyter Notebook, Google Colab, Git, GitHub |
 
 ---
 
@@ -49,17 +58,17 @@ I am a Data Science student with hands-on experience in Python, Machine Learning
 
 ### 1. ResearchForge – Agentic AI Research Assistant
 
-An AI-powered research assistant that uses Retrieval-Augmented Generation (RAG) and agentic retrieval workflows to support academic literature analysis.
+An AI-powered research assistant that combines Retrieval-Augmented Generation (RAG) with agentic retrieval workflows for academic literature analysis.
 
 - Processed 25 open-access AI/ML research papers into 653 text chunks.
 - Generated semantic embeddings using Sentence Transformers (SBERT) and indexed them using FAISS.
 - Integrated Groq-hosted LLaMA 3.1 for source-aware question answering.
 - Implemented research-gap identification, methodology extraction and cross-paper comparison.
-- Agentic RAG scored 4.75/5 versus 4.30/5 for Simple RAG in a small-scale evaluation.
+- Achieved a 4.75/5 score for Agentic RAG versus 4.30/5 for Simple RAG in a small-scale evaluation.
 
-**Technologies:** Python, LangChain, RAG, NLP, SBERT, FAISS, Groq, LLaMA 3.1, Streamlit
+**Tech Stack:** Python, LangChain, RAG, NLP, SBERT, FAISS, Groq, LLaMA 3.1, Streamlit
 
-🔗 [View Repository](https://github.com/piyushbhati210/ResearchForge)
+🔗 [GitHub Repository](https://github.com/piyushbhati210/ResearchForge)
 
 ---
 
@@ -73,9 +82,9 @@ A GeoAI research prototype combining satellite image classification and pixel-le
 - Achieved 83.11% validation accuracy for land-cover classification and 83.87% validation Dice score for change detection.
 - Built a Streamlit dashboard to demonstrate model predictions and visual results.
 
-**Technologies:** Python, PyTorch, Computer Vision, EuroSAT, Sentinel-2, NumPy, Pandas, Streamlit
+**Tech Stack:** Python, PyTorch, Computer Vision, EuroSAT, Sentinel-2, NumPy, Pandas, Streamlit
 
-🔗 [View Repository](https://github.com/piyushbhati210/GeoEarthFM)
+🔗 [GitHub Repository](https://github.com/piyushbhati210/GeoEarthFM)
 
 ---
 
@@ -88,24 +97,24 @@ A research project exploring privacy-preserving machine learning through central
 - Compared centralized and federated model performance.
 - Applied SHAP to interpret model predictions.
 
-**Technologies:** Python, PyTorch, Flower, Machine Learning, Deep Learning, SHAP
+**Tech Stack:** Python, PyTorch, Flower, Machine Learning, Deep Learning, SHAP
 
-🔗 [View Repository](https://github.com/piyushbhati210/Federated-Learning-Network-Anomaly-Detection)
+🔗 [GitHub Repository](https://github.com/piyushbhati210/Federated-Learning-Network-Anomaly-Detection)
 
 ---
 
 ### 4. SurveyGuard – Survey Data Quality & Field Monitoring
 
-A survey data quality monitoring system designed to identify data inconsistencies and interviewer risk patterns.
+A survey data quality monitoring system designed to identify data inconsistencies and interviewer risk patterns using synthetic survey data.
 
 - Processed 5,937 synthetic survey records across five states and 20 districts.
 - Implemented 16 validation rules across six data-quality dimensions.
-- Built data cleaning and validation workflows.
-- Developed dashboards for survey monitoring, data quality and interviewer performance.
+- Developed data cleaning and validation workflows.
+- Built dashboards for survey monitoring, data quality and interviewer performance.
 
-**Technologies:** Python, Pandas, SQL, React, Streamlit
+**Tech Stack:** Python, Pandas, SQL, React, Streamlit
 
-🔗 [View Repository](https://github.com/piyushbhati210/SurveyGuard)
+🔗 [GitHub Repository](https://github.com/piyushbhati210/SurveyGuard)
 
 ---
 
@@ -119,9 +128,9 @@ An interactive retail analytics solution for exploring sales performance and cus
 - Applied market basket analysis to identify purchasing patterns.
 - Validated workflows with 44 passing tests.
 
-**Technologies:** Python, Pandas, SQL, SQLite, Streamlit, Plotly, SciPy
+**Tech Stack:** Python, Pandas, SQL, SQLite, Streamlit, Plotly, SciPy
 
-🔗 [View Repository](https://github.com/piyushbhati210/RetailPulse-AI)
+🔗 [GitHub Repository](https://github.com/piyushbhati210/RetailPulse-AI)
 
 ---
 
@@ -129,34 +138,55 @@ An interactive retail analytics solution for exploring sales performance and cus
 
 An AI-powered resource assistant designed to help users find relevant information through retrieval-based question answering.
 
-**Technologies:** Python, Generative AI, RAG, NLP, LLMs
+**Tech Stack:** Python, Generative AI, RAG, NLP, LLMs
 
-🔗 [View Repository](https://github.com/piyushbhati210/kedara)
+🔗 [GitHub Repository](https://github.com/piyushbhati210/kedara)
 
 ---
 
 ## 📚 Additional Projects
 
-- [Food Delivery Time Prediction](https://github.com/piyushbhati210/food-delivery-time-prediction-ml)
-- [IPL Data Analysis](https://github.com/piyushbhati210/IPL-EDA-Cricket-Analytics)
-- [Scam Analysis Project](https://github.com/piyushbhati210/scam-analysis-project)
-- [Computer Vision Projects](https://github.com/piyushbhati210/Computer-Vision)
+| Project | Description | Repository |
+|---|---|---|
+| Food Delivery Time Prediction | Predictive modelling and feature engineering | [View Project](https://github.com/piyushbhati210/food-delivery-time-prediction-ml) |
+| IPL Data Analysis | Exploratory data analysis of IPL ball-by-ball data | [View Project](https://github.com/piyushbhati210/IPL-EDA-Cricket-Analytics) |
+| Scam Analysis | Analysis of FBI IC3 and FTC cyber fraud complaints | [View Project](https://github.com/piyushbhati210/scam-analysis-project) |
+| Computer Vision | Image processing and computer vision projects | [View Project](https://github.com/piyushbhati210/Computer-Vision) |
 
 ---
 
-## 📈 GitHub Contributions
+## 📈 GitHub Activity
 
-I continuously work on improving my technical skills through project development, experimentation and learning new technologies.
-
----
-
-## 📫 Connect With Me
-
-- 📍 Pune, Maharashtra, India
-- 📧 Email: piyushbhati9413@gmail.com
-- 💼 LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
-- 💻 GitHub: [piyushbhati210](https://github.com/piyushbhati210)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=piyushbhati210&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyushbhati210&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages"/>
+</p>
 
 ---
 
-⭐ Thank you for visiting my profile! Feel free to explore my repositories and connect with me.
+## 📚 Currently Learning
+
+- Generative AI and advanced RAG workflows
+- Machine Learning and Deep Learning
+- Data Engineering and automated data pipelines
+- Building and deploying practical AI solutions
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+  <a href="https://piyush-bhati-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/piyush-bhati-85650b285/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:piyushbhati9413@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Thank you for visiting my profile! Feel free to explore my projects and connect with me.
+</p>
